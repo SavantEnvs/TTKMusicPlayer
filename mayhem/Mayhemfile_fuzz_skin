@@ -1,0 +1,9 @@
+project: savantenvs/TTKMusicPlayer
+target: fuzz_skin
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_skin/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_skin
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<QrcInfos>
+<QrcHeadInfo SaveTime="0" Version="100"/>
+<LyricInfo LyricCount="1">
+<Lyric_1 LyricType="1" LyricContent="[ti:Song]
+[1000,1000]hello(1000,500)world(1500,500)
+"/>
+</LyricInfo>
+</QrcInfos>

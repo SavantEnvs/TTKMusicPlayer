@@ -1,0 +1,9 @@
+project: savantenvs/TTKMusicPlayer
+target: fuzz_playlist
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_playlist/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_playlist
+    libfuzzer: true
+    timeout: 5

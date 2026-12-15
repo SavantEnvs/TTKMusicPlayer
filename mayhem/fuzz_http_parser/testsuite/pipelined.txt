@@ -1,0 +1,7 @@
+GET /music/missing.mp3?x=1#f HTTP/1.0
+Host: tv
+Connection: keep-alive
+
+GET /other HTTP/1.1
+Host: tv
+
